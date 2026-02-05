@@ -1,0 +1,16 @@
+title: 한산
+description: 한산 서비스 법적 문서
+theme: jekyll-theme-minimal
+markdown: kramdown
+
+# 파일 포함 설정
+include:
+  - PRIVACY_POLICY.md
+  - TERMS_OF_SERVICE.md
+
+# 기본 레이아웃 설정
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
